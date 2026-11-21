@@ -37,6 +37,5 @@ while True:
     else:
         percentage_2 = int((AIR_VALUE - raw_value_2) / (AIR_VALUE - WATER_VALUE) * 100)
         
-    print(f"EK1940 Sensor 1: {raw_value_1} | Moisture: {percentage_1}%")
-    print(f"EK1940 Sensor 2: {raw_value_2} | Moisture: {percentage_2}%")
+    print(f"{raw_value_1},{percentage_1},{raw_value_2},{percentage_2}")
     time.sleep(1)
