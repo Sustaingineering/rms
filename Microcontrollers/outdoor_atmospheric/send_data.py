@@ -53,6 +53,9 @@ with serial.Serial(SERIAL_PORT, BAUD_RATE, timeout=1) as ser:
     while True:
         line = ser.readline().decode('utf-8')
 
+        if line == "" or line == " ":
+            continue
+
         if line and (time.monotonic() - last_send) > PUBLISH_INTERVAL:
             clean_and_send(line)
             last_send = time.monotonic()
