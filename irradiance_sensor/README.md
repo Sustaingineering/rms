@@ -46,7 +46,7 @@ Expected at full sun: ≈ 0.60 A, 9 mV across the 15 mΩ shunt, 0.61 V panel vol
 4. On S3 and C3 boards, set Tools → **USB CDC On Boot → Enabled**.
 5. Upload. If it hangs at "Connecting…", hold **BOOT**. Open the Serial Monitor at 115200 baud.
 
-Wi-Fi is optional and off by default. Put an SSID and password in the sketch to serve a live page at `http://<ESP32 IP>/`, but don't commit them.
+Live web page: with `WIFI_SSID` empty the ESP32 makes its own network. Join **Irradiance-Sensor** (password `solar1234`) and open http://192.168.4.1. To use a 2.4 GHz hotspot instead, set `WIFI_SSID`/`WIFI_PASS`, but don't commit them.
 
 ### Sending to Adafruit IO (Raspberry Pi)
 
